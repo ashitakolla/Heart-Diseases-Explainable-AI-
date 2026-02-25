@@ -1,0 +1,119 @@
+{
+    "parameters": {
+        "feature": "oldpeak",
+        "perturbation": 0.5,
+        "instance_idx": 0
+    },
+    "predictions": {
+        "original": {
+            "class": "No Disease",
+            "probability": 0.7995730852200416
+        },
+        "perturbed": {
+            "class": "No Disease",
+            "probability": 0.7464207315013671
+        }
+    },
+    "lime": {
+        "top_k_original": [
+            {
+                "feature": "ca <= 0.00",
+                "weight": -0.257996537105731
+            },
+            {
+                "feature": "oldpeak <= 0.00",
+                "weight": -0.19792938823556944
+            },
+            {
+                "feature": "exang <= 0.00",
+                "weight": -0.18902038195190873
+            },
+            {
+                "feature": "chol <= 177.00",
+                "weight": 0.17662012403744135
+            },
+            {
+                "feature": "0.00 < cp <= 2.00",
+                "weight": -0.13327752892348774
+            }
+        ],
+        "top_k_perturbed": [
+            {
+                "feature": "ca <= 0.00",
+                "weight": -0.2508570298391462
+            },
+            {
+                "feature": "exang <= 0.00",
+                "weight": -0.18510277903350889
+            },
+            {
+                "feature": "chol <= 177.00",
+                "weight": 0.17233680330766893
+            },
+            {
+                "feature": "0.00 < cp <= 2.00",
+                "weight": -0.135833821151539
+            },
+            {
+                "feature": "thalch > 156.00",
+                "weight": -0.11325667819455768
+            }
+        ],
+        "feature_weight_change": {
+            "original": -0.19792938823556944,
+            "perturbed": -0.06981767077615564,
+            "delta": 0.1281117174594138
+        }
+    },
+    "shap": {
+        "top_k_original": [
+            {
+                "feature": "thalch",
+                "value": -0.596591840224501
+            },
+            {
+                "feature": "oldpeak",
+                "value": -0.5040574042094137
+            },
+            {
+                "feature": "exang",
+                "value": -0.37101826713897146
+            },
+            {
+                "feature": "sex",
+                "value": 0.324280147153573
+            },
+            {
+                "feature": "age",
+                "value": -0.2924753834993229
+            }
+        ],
+        "top_k_perturbed": [
+            {
+                "feature": "thalch",
+                "value": -0.596591840224501
+            },
+            {
+                "feature": "exang",
+                "value": -0.37101826713897146
+            },
+            {
+                "feature": "sex",
+                "value": 0.324280147153573
+            },
+            {
+                "feature": "age",
+                "value": -0.2924753834993229
+            },
+            {
+                "feature": "ca",
+                "value": -0.20635752017733397
+            }
+        ],
+        "feature_value_change": {
+            "original": -0.5040574042094137,
+            "perturbed": -0.20004208200831974,
+            "delta": 0.30401532220109395
+        }
+    }
+}

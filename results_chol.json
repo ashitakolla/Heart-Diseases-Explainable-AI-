@@ -1,0 +1,119 @@
+{
+    "parameters": {
+        "feature": "chol",
+        "perturbation": 10.0,
+        "instance_idx": 5
+    },
+    "predictions": {
+        "original": {
+            "class": "No Disease",
+            "probability": 0.9552579927753262
+        },
+        "perturbed": {
+            "class": "No Disease",
+            "probability": 0.9573430958021838
+        }
+    },
+    "lime": {
+        "top_k_original": [
+            {
+                "feature": "ca <= 0.00",
+                "weight": -0.24919601303182637
+            },
+            {
+                "feature": "exang <= 0.00",
+                "weight": -0.18538253587056608
+            },
+            {
+                "feature": "0.00 < cp <= 2.00",
+                "weight": -0.14142851333815898
+            },
+            {
+                "feature": "chol > 264.00",
+                "weight": -0.1371830904389017
+            },
+            {
+                "feature": "fbs <= 0.00",
+                "weight": -0.09964871266569597
+            }
+        ],
+        "top_k_perturbed": [
+            {
+                "feature": "ca <= 0.00",
+                "weight": -0.24919671554251055
+            },
+            {
+                "feature": "exang <= 0.00",
+                "weight": -0.1853833010375652
+            },
+            {
+                "feature": "0.00 < cp <= 2.00",
+                "weight": -0.14143009011344465
+            },
+            {
+                "feature": "chol > 264.00",
+                "weight": -0.13718557845125157
+            },
+            {
+                "feature": "fbs <= 0.00",
+                "weight": -0.09964943055681023
+            }
+        ],
+        "feature_weight_change": {
+            "original": -0.1371830904389017,
+            "perturbed": -0.13718557845125157,
+            "delta": -2.4880123498660645e-06
+        }
+    },
+    "shap": {
+        "top_k_original": [
+            {
+                "feature": "sex",
+                "value": -1.2971205886142922
+            },
+            {
+                "feature": "cp",
+                "value": -0.8008153688175932
+            },
+            {
+                "feature": "chol",
+                "value": -0.45931700109425755
+            },
+            {
+                "feature": "exang",
+                "value": -0.37101826713897146
+            },
+            {
+                "feature": "slope",
+                "value": -0.27118376956399753
+            }
+        ],
+        "top_k_perturbed": [
+            {
+                "feature": "sex",
+                "value": -1.2971205886142922
+            },
+            {
+                "feature": "cp",
+                "value": -0.8008153688175932
+            },
+            {
+                "feature": "chol",
+                "value": -0.5092210646638206
+            },
+            {
+                "feature": "exang",
+                "value": -0.37101826713897146
+            },
+            {
+                "feature": "slope",
+                "value": -0.27118376956399753
+            }
+        ],
+        "feature_value_change": {
+            "original": -0.45931700109425755,
+            "perturbed": -0.5092210646638206,
+            "delta": -0.049904063569563006
+        }
+    }
+}
